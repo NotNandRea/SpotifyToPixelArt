@@ -21,6 +21,14 @@ The goal was **not** to copy or reproduce someone else’s work, but to explore 
 
 ---
 
+## 🎥 Demo Video
+
+You can see the project running on real hardware here:
+
+👉 **https://youtube.com/shorts/uB8ubTG0S3g?feature=share**
+
+---
+
 ## ✨ Features
 
 - Fetches the currently playing Spotify track in real time  
@@ -35,10 +43,12 @@ The goal was **not** to copy or reproduce someone else’s work, but to explore 
 
 ## 🧰 Hardware Requirements
 
-- Raspberry Pi **Zero**, **Zero W**, or **Raspberry Pi 4** (tested)  
-- **16×16 NeoPixel LED matrix** (256 RGB LEDs)  
+- Raspberry Pi **Zero W**, or **Raspberry Pi 4** (tested)  
+- **WS2812B 16×16 RGB LED matrix**, fully compatible with the Adafruit NeoPixel library  
 - Suitable external power supply for the LED matrix  
-- *(Optional)* a 3D-printed enclosure for the display
+- *(Optional)* **3D-printed enclosure:**  
+  I used and printed the STL model from this project →  
+  https://github.com/bitluni/PicoWMatrixSceenShare
 
 ---
 
